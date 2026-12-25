@@ -61,7 +61,7 @@ public struct ResourceFormat {
             return AppleSingleFormat()
         case AppleDoubleFormat.signature:
             return AppleDoubleFormat()
-        case _ where MacBinaryFormat.matches(data: data):
+        case _ where MacBinaryFormat.matches(reader: reader):
             return MacBinaryFormat()
         default:
             // Fallback to classic
